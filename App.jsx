@@ -9,7 +9,7 @@ import {
   reconstructSecret,
   encryptFileAES,
   decryptFileAES,
-} from "./crypto/vaultCrypto";
+} from "./vaultCrypto";
 
 const API = `http://${window.location.hostname}:8000/api`;
 
